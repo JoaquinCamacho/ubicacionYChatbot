@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer TP</title>
+
+    <link rel="shortcut icon" href="/images/geolocalizacion.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="estilos.css">
+
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+</head>
+<body>
+    
+    <header>
+        <h1>Asistente de Ubicacion</h1>
+    </header>
+    
+    <main class="container">
+        <section class="sectionUbi">
+            <div class="mapa">
+                <div id="map"></div>
+                <pre id="coordenadas"></pre>
+            </div>
+            
+            <div class="buttons">
+                <button id="buttonUbi" class="button">Obtener Ubicacion</button>
+                <button id="buttonBorrar" class="button">Borrar Ubicacion</button>
+            </div>
+        </section>
+        
+        <hr>    
+        
+        <section class="sectionChatBot">
+            <div id="chat" class="chat">
+                <p>🤖​:Hola soy tu asistente virtual, ¿te puedo en ayudar en algo?</p>
+
+                <form id="form">
+                    <input id="input" type="text" placeholder="Escribime tu consulta">
+                    <button id="buttonForm" class="button">Enviar</button>
+                </form>
+            </div>
+            
+        </section>
+        
+    </main>
+    
+    <footer>ISEC | Programación con Entornos de trabajo | 2026</footer>
+    
+    
+    <script type="module" src="app.js"></script>
+</body>
+</html>
